@@ -35,9 +35,9 @@ services:
       - key: KEEPALIVE_INTERVAL
         value: "480"
       - key: MAX_CONCURRENCY
-        value: "300"
+        value: "500"
       - key: BATCH_CONCURRENCY
-        value: "150"
+        value: "250"
       - key: CHECK_TIMEOUT
         value: "7"
       - key: CONNECT_TIMEOUT
@@ -48,6 +48,14 @@ services:
         value: "3"
       - key: TOP_N
         value: "10"
+      - key: TCP_PROBE_ENABLED
+        value: "true"
+      - key: PROBE_TIMEOUT
+        value: "2.0"
+      - key: PROTOCOL_STAGGER
+        value: "2.0"
+      - key: PROGRESS_INTERVAL
+        value: "2.0"
 
 databases:
   - name: proxy-checker-sessions
